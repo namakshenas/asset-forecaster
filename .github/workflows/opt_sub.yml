@@ -1,0 +1,46 @@
+name: Optimization Online submissions11
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # every hour
+  workflow_dispatch:       # lets you run it manually to test
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check whether the halt notice is gone
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          URL="https://optimization-online.org/new-submissions-halted/"
+
+          out=$(curl -sL -m 30 -o page.html -w '%{http_code} %{url_effective}' "$URL") || {
+            echo "curl failed, skipping this run"
+            exit 0
+          }
+          code=${out%% *}
+          final=${out#* }
+          echo "HTTP $code, final URL: $final"
+
+          # Server errors, rate limits or bot blocks: don't alert, just retry next hour
+          if [[ "$code" == 5* || "$code" == 429 || "$code" == 403 ]]; then
+            echo "Transient error or blocked, skipping this run"
+            exit 0
+          fi
+
+          # Still halted: page exists, is not redirected elsewhere, and still shows the notice
+          if [[ "$code" == 200 && "$final" == *"new-submissions-halted"* ]] \
+             && grep -qi "New Submissions Halted" page.html; then
+            echo "Still halted."
+            exit 0
+          fi
+
+          # Notice page is gone, redirected or changed: notify
+          curl -sf \
+            -H "Title: Optimization Online: halt notice changed" \
+            -H "Priority: high" \
+            -H "Tags: tada" \
+            -H "Click: https://optimization-online.org/submit/" \
+            -d "The New Submissions Halted page is gone or changed (HTTP $code). Submissions may be open again. Tap to open the Submit page." \
+            "https://ntfy.sh/$NTFY_TOPIC"
