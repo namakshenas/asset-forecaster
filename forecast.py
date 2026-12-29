@@ -1,13 +1,12 @@
-"""Range forecast: an ETS centre line with 80% and 95% price bands.
+"""One-month price forecasts from five fast statistical methods, one line each.
 
-The centre is an exponential-smoothing (ETS) model on log prices. The bands come from recent
-volatility, scaled so that they would have held the right share of past moves for that asset.
+All of them work on log prices, so a forecast is a percentage move from the last close.
 """
 
 import numpy as np
 import pandas as pd
 import yfinance as yf
-from statsforecast.models import AutoETS
+from statsforecast.models import AutoARIMA, AutoCES, AutoETS, AutoTheta
 
 # steps_per_week / steps_per_month count trading days: crypto trades daily, futures on weekdays.
 _DAILY = {"freq": "D", "week": 7, "month": 30}
@@ -19,9 +18,9 @@ ASSETS = {
     "SILVER": {"symbol": "SI=F", **_WEEKDAYS},
     "BRENT": {"symbol": "BZ=F", **_WEEKDAYS},
 }
-LEVELS = (80, 95)
 START_DATE = "2018-01-01"
-WINDOW = 504  # trading days used for the centre line and the long-run volatility
+WINDOW = 504  # trading days each method is fitted on
+TREND_DAYS = 63  # about three months of trading days
 
 
 def load_close(symbol):
@@ -37,33 +36,27 @@ def load_close(symbol):
     return close
 
 
-def volatility(log_price):
-    """Daily volatility on each date: half recent (weighted to the last month or so), half long-run."""
-    squared = log_price.diff() ** 2
-    recent = squared.ewm(alpha=0.03, min_periods=60).mean()
-    long_run = squared.rolling(WINDOW, min_periods=WINDOW // 2).mean()
-    return np.sqrt((recent + long_run) / 2)
+def _statsforecast(model):
+    return lambda log_price, steps: model.forecast(log_price, steps)["mean"]
 
 
-def band_widths(log_price, steps):
-    """Half-width of each band in log price, for 1..steps days ahead: {level: array}."""
-    vol = volatility(log_price)
-    widths = {level: np.empty(steps) for level in LEVELS}
-    for h in range(1, steps + 1):
-        # Past h-day moves, measured in units of what volatility suggested at the time.
-        moves = ((log_price.shift(-h) - log_price).abs() / (vol * np.sqrt(h))).dropna()
-        for level in LEVELS:
-            widths[level][h - 1] = moves.quantile(level / 100) * vol.iloc[-1] * np.sqrt(h)
-    return {level: np.maximum.accumulate(w) for level, w in widths.items()}
+def _trend(log_price, steps):
+    """Carry on a quarter of the average daily move of the last three months."""
+    daily = (log_price[-1] - log_price[-1 - TREND_DAYS]) / TREND_DAYS
+    return log_price[-1] + 0.25 * daily * np.arange(1, steps + 1)
+
+
+METHODS = {
+    "ETS": _statsforecast(AutoETS(model="ZZN")),
+    "Theta": _statsforecast(AutoTheta()),
+    "ARIMA": _statsforecast(AutoARIMA(seasonal=False)),
+    "CES": _statsforecast(AutoCES(model="N")),
+    "Trend": _trend,
+}
 
 
 def forecast(close, steps, freq):
-    """DataFrame indexed by future date with columns center, lo80, hi80, lo95, hi95."""
-    log_price = np.log(close)
-    center = AutoETS(model="ZZN").forecast(log_price.to_numpy()[-WINDOW:], steps)["mean"]
-    out = {"center": np.exp(center)}
-    for level, width in band_widths(log_price, steps).items():
-        out[f"lo{level}"] = np.exp(center - width)
-        out[f"hi{level}"] = np.exp(center + width)
+    """DataFrame indexed by future date with one price column per method."""
+    log_price = np.log(close.to_numpy(dtype=float))[-WINDOW:]
     dates = pd.date_range(close.index[-1], periods=steps + 1, freq=freq)[-steps:]
-    return pd.DataFrame(out, index=dates)
+    return pd.DataFrame({name: np.exp(method(log_price, steps)) for name, method in METHODS.items()}, index=dates)

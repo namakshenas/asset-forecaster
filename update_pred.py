@@ -1,4 +1,4 @@
-"""Forecast each asset's price range for the next month into predictions/<asset>.json.
+"""Forecast each asset's price for the next month, one line per method, into predictions/<asset>.json.
 
 Then draw the charts with:  npm --prefix charts run render
 """
@@ -9,7 +9,7 @@ from pathlib import Path
 
 from forecast import ASSETS, forecast, load_close
 
-HISTORY_POINTS = 90  # closing prices shown before the forecast
+HISTORY_POINTS = 45  # closing prices shown before the forecast
 OUT_DIR = Path(__file__).parent / "predictions"
 
 
@@ -22,14 +22,14 @@ def main():
             "asset": asset,
             "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "history": [[str(d.date()), round(float(p), 2)] for d, p in close.tail(HISTORY_POINTS).items()],
-            "forecast": [
-                {"date": str(d.date()), **{k: round(float(v), 2) for k, v in row.items()}}
-                for d, row in pred.iterrows()
-            ],
+            "forecasts": {
+                method: [[str(d.date()), round(float(p), 2)] for d, p in line.items()]
+                for method, line in pred.items()
+            },
         }
         (OUT_DIR / f"{asset.lower()}.json").write_text(json.dumps(out) + "\n")
-        end = out["forecast"][-1]
-        print(f"{asset}: {out['history'][-1][1]} -> {end['date']} 80% range {end['lo80']} to {end['hi80']}")
+        ends = ", ".join(f"{method} {line[-1][1]}" for method, line in out["forecasts"].items())
+        print(f"{asset}: {out['history'][-1][1]} -> {ends}")
 
 
 if __name__ == "__main__":

@@ -1,100 +1,115 @@
 <svg width="1000" height="520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1000 520">
 <rect width="1000" height="520" x="0" y="0" fill="#191919"></rect>
-<path d="M69 476.5L972 476.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 417.5L972 417.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 358.5L972 358.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 300.5L972 300.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 241.5L972 241.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 182.5L972 182.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 124.5L972 124.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-32"></path>
-<path d="M69 476.5L972 476.5" fill="none" pointer-events="visible" stroke="#303030" stroke-linecap="round" class="zr8-cls-32"></path>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 476)" fill="#9c9c9c">$3,000</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 417.3333)" fill="#9c9c9c">$3,300</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 358.6667)" fill="#9c9c9c">$3,600</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 300)" fill="#9c9c9c">$3,900</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 241.3333)" fill="#9c9c9c">$4,200</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 182.6667)" fill="#9c9c9c">$4,500</text>
-<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 124)" fill="#9c9c9c">$4,800</text>
-<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(137.114 484)" fill="#9c9c9c">Sep 1</text>
-<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(307.4989 484)" fill="#9c9c9c">Oct 1</text>
-<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(483.5633 484)" fill="#9c9c9c">Nov 1</text>
-<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(653.9482 484)" fill="#9c9c9c">Dec 1</text>
-<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(830.0126 484)" fill="#9c9c9c">Jan 1</text>
+<path d="M69 476.5L972 476.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 425.5L972 425.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 375.5L972 375.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 325.5L972 325.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 275.5L972 275.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 224.5L972 224.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 174.5L972 174.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 124.5L972 124.5" fill="none" pointer-events="visible" stroke="#303030" class="zr8-cls-39"></path>
+<path d="M69 476.5L972 476.5" fill="none" pointer-events="visible" stroke="#303030" stroke-linecap="round" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 476)" fill="#9c9c9c">$3,500</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 425.7143)" fill="#9c9c9c">$3,600</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 375.4286)" fill="#9c9c9c">$3,700</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 325.1429)" fill="#9c9c9c">$3,800</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 274.8571)" fill="#9c9c9c">$3,900</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 224.5714)" fill="#9c9c9c">$4,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 174.2857)" fill="#9c9c9c">$4,100</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" transform="translate(60.96 124)" fill="#9c9c9c">$4,200</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(192.5339 484)" fill="#9c9c9c">Nov 5</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(287.5907 484)" fill="#9c9c9c">Nov 15</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(354.1305 484)" fill="#9c9c9c">Nov 22</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(487.2101 484)" fill="#9c9c9c">Dec 6</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(572.7613 484)" fill="#9c9c9c">Dec 15</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(639.3011 484)" fill="#9c9c9c">Dec 22</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(772.3806 484)" fill="#9c9c9c">Jan 5</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(867.4375 484)" fill="#9c9c9c">Jan 15</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(933.9773 484)" fill="#9c9c9c">Jan 22</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(154.5112 484)" fill="#9c9c9c">Nov 1</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(439.6817 484)" fill="#9c9c9c">Dec 1</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: normal normal 12px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" xml:space="preserve" y="6" transform="translate(734.3579 484)" fill="#9c9c9c">Jan 1</text>
+<polygon points="696.3 476 972 476 972 124 696.3 124" fill="rgb(255,255,255)" fill-opacity="0.045" stroke="#efefef" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr8-cls-39"></polygon>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" y="6" transform="translate(704.3352 132)" fill="#9c9c9c">Forecast</text>
 <g clip-path="url(#zr8-c0)">
-<path d="M807.3 358.1L813 333.1L818.7 323.4L824.3 314.1L830 305.8L847.1 299.6L852.7 293.8L858.4 288.2L864.1 281.7L869.8 277.1L886.8 272.3L892.5 269.2L898.2 266.8L903.8 263L909.5 262.9L926.6 260.4L932.2 258.1L937.9 255.9L943.6 253.1L949.3 249.9L966.3 246.9L972 242.7L972 457.2L966.3 454.1L949.3 451.8L943.6 449.4L937.9 447.3L932.2 445.6L926.6 443.8L909.5 441.9L903.8 441.8L898.2 438.9L892.5 437L886.8 434.5L869.8 430.7L864.1 426.9L858.4 421.6L852.7 417L847.1 412L830 406.7L824.3 399.5L818.7 391.1L813 382.2L807.3 358.1Z" fill="#338ced29" class="zr8-cls-32"></path>
+<path d="M696.3 424.2L705.8 424.2L715.3 424.2L724.9 424.2L734.4 424.2L762.9 424.2L772.4 424.2L781.9 424.2L791.4 424.2L800.9 424.2L829.4 424.2L838.9 424.2L848.4 424.2L857.9 424.2L867.4 424.2L896 424.2L905.5 424.2L915 424.2L924.5 424.2L934 424.2L962.5 424.2L972 424.2" fill="none" pointer-events="visible" stroke="#338ced" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-41"></path>
 </g>
 <g clip-path="url(#zr8-c1)">
-<path d="M807.3 358.1L813 343.9L818.7 337.8L824.3 332.9L830 328.6L847.1 325.4L852.7 321.9L858.4 319.6L864.1 316.9L869.8 313.9L886.8 312.3L892.5 309.5L898.2 306.3L903.8 303.3L909.5 300.6L926.6 297.1L932.2 295.5L937.9 293.3L943.6 290.5L949.3 288.6L966.3 287.5L972 286.5L972 423L966.3 422.2L949.3 421.3L943.6 419.7L937.9 417.4L932.2 415.5L926.6 414.2L909.5 411.1L903.8 408.9L898.2 406.3L892.5 403.5L886.8 401.1L869.8 399.6L864.1 397L858.4 394.5L852.7 392.5L847.1 389.2L830 386.4L824.3 382.3L818.7 377.8L813 371.9L807.3 358.1Z" fill="#338ced42" class="zr8-cls-32"></path>
+<path d="M696.3 424.2L705.8 422L715.3 421.2L724.9 420.5L734.4 419.7L762.9 419L772.4 418.3L781.9 417.5L791.4 416.8L800.9 416L829.4 415.3L838.9 414.6L848.4 413.8L857.9 413.1L867.4 412.3L896 411.6L905.5 410.8L915 410.1L924.5 409.3L934 408.6L962.5 407.9L972 407.1" fill="none" pointer-events="visible" stroke="#e76624" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-41"></path>
 </g>
 <g clip-path="url(#zr8-c2)">
-<path d="M807.3 358.1L813 382.2L818.7 391.1L824.3 399.5L830 406.7L847.1 412L852.7 417L858.4 421.6L864.1 426.9L869.8 430.7L886.8 434.5L892.5 437L898.2 438.9L903.8 441.8L909.5 441.9L926.6 443.8L932.2 445.6L937.9 447.3L943.6 449.4L949.3 451.8L966.3 454.1L972 457.2" fill="none" pointer-events="visible" stroke="#338ced29" stroke-width="2" stroke-opacity="0" stroke-linejoin="bevel" class="zr8-cls-32"></path>
-</g>
-<g clip-path="url(#zr8-c0)">
-<path d="M807.3 358.1L813 333.1L818.7 323.4L824.3 314.1L830 305.8L847.1 299.6L852.7 293.8L858.4 288.2L864.1 281.7L869.8 277.1L886.8 272.3L892.5 269.2L898.2 266.8L903.8 263L909.5 262.9L926.6 260.4L932.2 258.1L937.9 255.9L943.6 253.1L949.3 249.9L966.3 246.9L972 242.7" fill="none" pointer-events="visible" stroke="#338ced29" stroke-width="2" stroke-opacity="0" stroke-linejoin="bevel" class="zr8-cls-32"></path>
+<path d="M696.3 424.2L705.8 425.5L715.3 427.1L724.9 429L734.4 430.9L762.9 433L772.4 435.1L781.9 437.3L791.4 439.5L800.9 441.8L829.4 444L838.9 446.3L848.4 448.5L857.9 450.8L867.4 453.1L896 455.3L905.5 457.6L915 459.8L924.5 462.1L934 464.4L962.5 466.6L972 468.9" fill="none" pointer-events="visible" stroke="#00a888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-41"></path>
 </g>
 <g clip-path="url(#zr8-c3)">
-<path d="M807.3 358.1L813 371.9L818.7 377.8L824.3 382.3L830 386.4L847.1 389.2L852.7 392.5L858.4 394.5L864.1 397L869.8 399.6L886.8 401.1L892.5 403.5L898.2 406.3L903.8 408.9L909.5 411.1L926.6 414.2L932.2 415.5L937.9 417.4L943.6 419.7L949.3 421.3L966.3 422.2L972 423" fill="none" pointer-events="visible" stroke="#338ced42" stroke-width="2" stroke-opacity="0" stroke-linejoin="bevel" class="zr8-cls-32"></path>
-</g>
-<g clip-path="url(#zr8-c1)">
-<path d="M807.3 358.1L813 343.9L818.7 337.8L824.3 332.9L830 328.6L847.1 325.4L852.7 321.9L858.4 319.6L864.1 316.9L869.8 313.9L886.8 312.3L892.5 309.5L898.2 306.3L903.8 303.3L909.5 300.6L926.6 297.1L932.2 295.5L937.9 293.3L943.6 290.5L949.3 288.6L966.3 287.5L972 286.5" fill="none" pointer-events="visible" stroke="#338ced42" stroke-width="2" stroke-opacity="0" stroke-linejoin="bevel" class="zr8-cls-32"></path>
+<path d="M696.3 424.2L705.8 419.1L715.3 418L724.9 417L734.4 415.9L762.9 414.9L772.4 413.8L781.9 412.8L791.4 411.7L800.9 410.7L829.4 409.6L838.9 408.6L848.4 407.5L857.9 406.5L867.4 405.4L896 404.4L905.5 403.3L915 402.3L924.5 401.2L934 400.1L962.5 399.1L972 398" fill="none" pointer-events="visible" stroke="#d28e05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-41"></path>
 </g>
 <g clip-path="url(#zr8-c4)">
-<path d="M807.3 358.1L813 358.1L818.7 358.1L824.3 358.1L830 358.1L847.1 358.1L852.7 358.1L858.4 358.1L864.1 358.1L869.8 358.1L886.8 358.1L892.5 358.1L898.2 358.1L903.8 358.1L909.5 358.1L926.6 358.1L932.2 358.1L937.9 358.1L943.6 358.1L949.3 358.1L966.3 358.1L972 358.1" fill="none" pointer-events="visible" stroke="#338ced" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-34"></path>
+<path d="M696.3 424.2L705.8 425.2L715.3 426.3L724.9 427.3L734.4 428.3L762.9 429.4L772.4 430.4L781.9 431.5L791.4 432.5L800.9 433.6L829.4 434.6L838.9 435.6L848.4 436.7L857.9 437.7L867.4 438.8L896 439.8L905.5 440.8L915 441.9L924.5 442.9L934 444L962.5 445L972 446" fill="none" pointer-events="visible" stroke="#e24d8b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-41"></path>
 </g>
-<path d="M-5 -5l424.6 0l0 23l-424.6 0Z" transform="translate(21 81)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr8-cls-32"></path>
-<path d="M0 4L18 4L18 6L0 6Z" transform="translate(21 82.5)" fill="#efefef" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-32"></path>
-<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" x="23" y="5" transform="translate(21 82.5)" fill="#efefef">Close</text>
-<path d="M0 -1.5l56.3 0l0 13l-56.3 0Z" transform="translate(21 82.5)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr8-cls-35"></path>
-<path d="M0 4L18 4L18 6L0 6Z" transform="translate(97.28 82.5)" fill="#338ced" ecmeta_series_index="5" ecmeta_data_index="1" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-32"></path>
-<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="5" transform="translate(97.28 82.5)" fill="#efefef">Middle of forecast</text>
-<path d="M0 -1.5l126 0l0 13l-126 0Z" transform="translate(97.28 82.5)" fill="none" pointer-events="visible" ecmeta_series_index="5" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr8-cls-35"></path>
-<path d="M2.5 0L15.5 0A2.5 2.5 0 0 1 18 2.5L18 7.5A2.5 2.5 0 0 1 15.5 10L2.5 10A2.5 2.5 0 0 1 0 7.5L0 2.5A2.5 2.5 0 0 1 2.5 0Z" transform="translate(243.24 82.5)" fill="#338ced61" ecmeta_series_index="3" ecmeta_data_index="2" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-32"></path>
-<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="5" transform="translate(243.24 82.5)" fill="#efefef">80% range</text>
-<path d="M0 -1.5l86.2 0l0 13l-86.2 0Z" transform="translate(243.24 82.5)" fill="none" pointer-events="visible" ecmeta_series_index="3" ecmeta_data_index="2" ecmeta_ssr_type="legend" class="zr8-cls-35"></path>
-<path d="M2.5 0L15.5 0A2.5 2.5 0 0 1 18 2.5L18 7.5A2.5 2.5 0 0 1 15.5 10L2.5 10A2.5 2.5 0 0 1 0 7.5L0 2.5A2.5 2.5 0 0 1 2.5 0Z" transform="translate(349.42 82.5)" fill="#338ced29" ecmeta_series_index="1" ecmeta_data_index="3" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-32"></path>
-<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="5" transform="translate(349.42 82.5)" fill="#efefef">95% range</text>
-<path d="M0 -1.5l86.2 0l0 13l-86.2 0Z" transform="translate(349.42 82.5)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="3" ecmeta_ssr_type="legend" class="zr8-cls-35"></path>
+<path d="M-5 -5l678.7 0l0 23l-678.7 0Z" transform="translate(21 83)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr8-cls-39"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(21 88.5)" fill="#efefef" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" x="23" y="1" transform="translate(21 88.5)" fill="#efefef">Close</text>
+<path d="M0 -5.5l56.3 0l0 13l-56.3 0Z" transform="translate(21 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(97.28 88.5)" fill="#338ced" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="1" transform="translate(97.28 88.5)" fill="#efefef">ETS  $3,603</text>
+<path d="M0 -5.5l95.7 0l0 13l-95.7 0Z" transform="translate(97.28 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(212.95 88.5)" fill="#e76624" ecmeta_series_index="2" ecmeta_data_index="2" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="1" transform="translate(212.95 88.5)" fill="#efefef">Theta  $3,637</text>
+<path d="M0 -5.5l103.7 0l0 13l-103.7 0Z" transform="translate(212.95 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="2" ecmeta_data_index="2" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(336.68 88.5)" fill="#00a888" ecmeta_series_index="3" ecmeta_data_index="3" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="1" transform="translate(336.68 88.5)" fill="#efefef">ARIMA  $3,514</text>
+<path d="M0 -5.5l111.5 0l0 13l-111.5 0Z" transform="translate(336.68 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="3" ecmeta_data_index="3" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(468.21 88.5)" fill="#d28e05" ecmeta_series_index="4" ecmeta_data_index="4" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="1" transform="translate(468.21 88.5)" fill="#efefef">CES  $3,655</text>
+<path d="M0 -5.5l97.1 0l0 13l-97.1 0Z" transform="translate(468.21 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="4" ecmeta_data_index="4" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
+<path d="M0 0l18 0l0 2l-18 0Z" transform="translate(585.31 88.5)" fill="#e24d8b" ecmeta_series_index="5" ecmeta_data_index="5" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-39"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" x="23" y="1" transform="translate(585.31 88.5)" fill="#efefef">Trend  $3,560</text>
+<path d="M0 -5.5l104.4 0l0 13l-104.4 0Z" transform="translate(585.31 88.5)" fill="none" pointer-events="visible" ecmeta_series_index="5" ecmeta_data_index="5" ecmeta_ssr_type="legend" class="zr8-cls-42"></path>
 <g clip-path="url(#zr8-c5)">
-<path d="M69 168.7L74.6 147.3L91.7 144L97.4 144.6L103 152.7L108.7 150.6L114.4 176.8L131.4 186.3L137.1 202.9L142.8 199.4L148.5 174.9L154.2 187.2L176.9 194.6L182.5 190.4L188.2 200.8L193.9 200.5L210.9 211.6L216.6 215.4L222.3 204.7L228 202.3L233.7 197.4L250.7 205.4L256.4 206.8L262.1 218.2L267.7 222.2L273.4 217.6L290.5 247.5L296.1 245.3L301.8 243.9L307.5 240.9L313.2 248.7L330.2 249.8L335.9 243.9L341.6 252.9L347.3 249.7L352.9 238.1L370 243.2L375.7 245.8L381.3 259.3L387 247.2L392.7 245L409.7 249.1L415.4 252.6L421.1 251.1L426.8 268.6L432.4 278.9L449.5 272.9L455.2 265.9L460.8 270.4L466.5 274.3L472.2 300.2L489.2 286.4L494.9 292.1L500.6 266.2L506.3 258.2L512 265.8L529 258.1L534.7 274.5L540.4 280.3L546 302.9L551.7 302.7L568.8 309.2L574.4 307L580.1 330.9L585.8 341.9L591.5 375.2L608.5 348.6L614.2 366.1L619.9 371.2L631.2 350.9L648.3 345.8L653.9 353.2L659.6 343.1L665.3 325.2L671 322.8L688 322.5L693.7 320.1L699.4 319.2L705.1 330.2L710.7 330.6L727.8 341.1L733.5 331.7L739.1 351.1L744.8 332.3L750.5 343.4L767.5 351.6L773.2 357.2L778.9 355L784.6 349.5L807.3 358.1" fill="none" pointer-events="visible" stroke="#efefef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-34"></path>
+<path d="M69 220.6L97.5 205.3L107 187.1L116.5 198.6L126 208.8L135.5 275.4L164 239.9L173.5 254.5L183 187.9L192.5 167.5L202 186.9L230.6 167L240.1 209.4L249.6 224.3L259.1 282.2L268.6 281.7L297.1 298.5L306.6 292.9L316.1 354.4L325.6 382.7L335.1 468.3L363.6 399.9L373.1 444.9L382.6 458L401.7 405.8L430.2 392.6L439.7 411.8L449.2 385.7L458.7 339.8L468.2 333.5L496.7 332.8L506.2 326.6L515.7 324.2L525.2 352.4L534.7 353.5L563.3 380.7L572.8 356.3L582.3 406.2L591.8 358L601.3 386.5L629.8 407.7L639.3 422L648.8 416.4L658.3 402.2L696.3 424.2" fill="none" pointer-events="visible" stroke="#efefef" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="zr8-cls-43"></path>
 </g>
-<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(5,0,0,5,807.2946,358.0604)" fill="#efefef" stroke="#191919" stroke-width="0.4" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr8-cls-32"></path>
-<path d="M-5 -5l489.8 0l0 49l-489.8 0Z" transform="translate(25 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr8-cls-32"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(5,0,0,5,696.3352,424.1554)" fill="#efefef" stroke="#191919" stroke-width="0.4" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr8-cls-39"></path>
+<path d="M-5 -5l524.7 0l0 49l-524.7 0Z" transform="translate(25 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr8-cls-39"></path>
 <text dominant-baseline="central" text-anchor="start" style="font-size:20px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;font-weight:600;" y="10" transform="translate(25 21)" fill="#efefef">Gold</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" y="32.5" transform="translate(25 21)" fill="#9c9c9c">Last close $3,603 on Dec 28, 2026. 80% range for Jan 26, 2027: $3,271 to $3,969.</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;" xml:space="preserve" y="32.5" transform="translate(25 21)" fill="#9c9c9c">Last close $3,603 on Dec 28, 2026. Legend shows each method&#39;s price on Jan 26, 2027.</text>
 <defs >
 <clipPath id="zr8-c0">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-32"></path>
+<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 <clipPath id="zr8-c1">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-32"></path>
+<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 <clipPath id="zr8-c2">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-32"></path>
+<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 <clipPath id="zr8-c3">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-32"></path>
+<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 <clipPath id="zr8-c4">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-33"></path>
+<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 <clipPath id="zr8-c5">
-<path d="M67 123l907 0l0 354l-907 0Z" fill="#000" class="zr8-cls-33"></path>
+<path d="M67 122.8l907 0l0 354.5l-907 0Z" fill="#000" class="zr8-cls-40"></path>
 </clipPath>
 </defs>
 <style ><![CDATA[
-.zr8-cls-32:hover {
+.zr8-cls-39:hover {
 pointer-events:none;
 }
-.zr8-cls-33:hover {
+.zr8-cls-40:hover {
 cursor:pointer;
 fill:rgba(0,0,0,1);
 }
-.zr8-cls-34:hover {
+.zr8-cls-41:hover {
 cursor:pointer;
+stroke-width:3;
 }
-.zr8-cls-35:hover {
+.zr8-cls-42:hover {
 cursor:pointer;
 fill:rgba(0,0,0,0);
+}
+.zr8-cls-43:hover {
+cursor:pointer;
 }
 
 ]]>

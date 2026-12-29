@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One-month price ranges</title>
+<title>One-month price forecasts</title>
 <style>
   :root { color-scheme: light dark; --page: #f6f6f5; --card: #ffffff; --ink: #191919; --muted: #666666; --line: #e4e4e2; }
   @media (prefers-color-scheme: dark) {
@@ -31,8 +31,7 @@
 </head>
 <body>
 <main>
-  <h1>One-month price ranges</h1>
-  <p>Where each price is likely to be, not which way it will go. 80% and 95% are how often the range should hold.</p>
+  <h1>One-month price forecasts</h1>
   <p id="status" role="status">Loading…</p>
   <nav aria-label="Asset"></nav>
   <div class="card" id="chart" role="img"></div>
@@ -57,10 +56,10 @@
       const tr = table.insertRow();
       for (const c of cells) tr.appendChild(document.createElement(tag)).textContent = c;
     };
-    addRow(['Date', 'Middle', '80% low', '80% high', '95% low', '95% high'], 'th');
-    for (const r of data.forecast) {
-      addRow([r.date, ...['center', 'lo80', 'hi80', 'lo95', 'hi95'].map((k) => money(r[k]))], 'td');
-    }
+    const methods = Object.keys(data.forecasts);
+    addRow(['Date', ...methods], 'th');
+    data.forecasts[methods[0]].forEach(([date], i) =>
+      addRow([date, ...methods.map((m) => money(data.forecasts[m][i][1]))], 'td'));
   }
 
   // On narrow screens the subtitle wraps and the legend takes several rows, so leave room for both.
@@ -70,7 +69,7 @@
     option.title.subtextStyle.overflow = 'break';
     option.legend.top = 96;
     option.legend.itemGap = 12;
-    option.grid.top = box.clientWidth < 480 ? 180 : 150;
+    option.grid.top = box.clientWidth < 480 ? 210 : 170;
     option.grid.left = 12;
     option.grid.right = 16;
     return option;
@@ -80,7 +79,7 @@
     const data = cache[current.id];
     if (!data) return;
     chart.setOption(fit(forecastOption(data, current.name, dark.matches ? 'dark' : 'light', { interactive: true })), true);
-    box.setAttribute('aria-label', `${current.name} closing price and one-month forecast range; values are in the forecast table`);
+    box.setAttribute('aria-label', `${current.name} closing price and one-month forecasts; values are in the forecast table`);
     status.textContent = `Updated ${data.generated}`;
     drawTable(data);
   }

@@ -1,7 +1,7 @@
 [project]
 name = "asset-forecaster"
 version = "0.2.0"
-description = "Daily one-month price range forecasts for Bitcoin, Ethereum, gold, silver and Brent crude."
+description = "Daily one-month price forecasts for Bitcoin, Ethereum, gold, silver and Brent crude."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

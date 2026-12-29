@@ -15,14 +15,14 @@ function save(path, option, width, height) {
 }
 
 function backtestRows() {
-  const file = readdirSync(new URL('backtests/', root)).filter((f) => /^range_.*\.csv$/.test(f)).sort().at(-1);
+  const file = readdirSync(new URL('backtests/', root)).filter((f) => /^methods_.*\.csv$/.test(f)).sort().at(-1);
   if (!file) return [];
   const [header, ...lines] = read(`backtests/${file}`).trim().split(/\r?\n/).map((l) => l.split(','));
   const records = lines.map((l) => Object.fromEntries(header.map((h, i) => [h, l[i]])));
-  const inside = (group) => (100 * group.filter((r) => +r.lo80 <= +r.actual && +r.actual <= +r.hi80).length) / group.length;
-  return ASSETS.map(({ id, name }) => {
-    const [week, month] = ['week', 'month'].map((h) => records.filter((r) => r.asset === id.toUpperCase() && r.horizon === h));
-    return { name, n: week.length, week: inside(week), month: inside(month) };
+  const miss = (group) => (100 * group.reduce((sum, r) => sum + Math.abs(r.forecast - r.actual) / r.last, 0)) / group.length;
+  return [...new Set(records.map((r) => r.method))].map((name) => {
+    const [week, month] = ['week', 'month'].map((h) => records.filter((r) => r.method === name && r.horizon === h));
+    return { name, n: week.length, week: miss(week), month: miss(month) };
   });
 }
 
@@ -31,5 +31,5 @@ for (const mode of ['light', 'dark']) {
   for (const { id, name } of ASSETS) {
     save(`predictions/${id}-${mode}.svg`, forecastOption(JSON.parse(read(`predictions/${id}.json`)), name, mode), 1000, 520);
   }
-  if (rows.length) save(`backtests/range-${mode}.svg`, backtestOption(rows, mode), 1000, 440);
+  if (rows.length) save(`backtests/methods-${mode}.svg`, backtestOption(rows, mode), 1000, 460);
 }
