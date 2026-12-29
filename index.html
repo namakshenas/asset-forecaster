@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-month price ranges</title>
+<style>
+  :root { color-scheme: light dark; --page: #f6f6f5; --card: #ffffff; --ink: #191919; --muted: #666666; --line: #e4e4e2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #101010; --card: #191919; --ink: #efefef; --muted: #9c9c9c; --line: #303030; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1120px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 4px; }
+  p { color: var(--muted); margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 12px; }
+  button { font: inherit; padding: 7px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; }
+  button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+  button:focus-visible, summary:focus-visible { outline: 2px solid #338ced; outline-offset: 2px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  #chart { height: 600px; }
+  details { margin-top: 12px; padding: 12px 20px; }
+  summary { cursor: pointer; }
+  .scroll { overflow-x: auto; margin-top: 8px; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 12px 6px 0; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 500; }
+</style>
+</head>
+<body>
+<main>
+  <h1>One-month price ranges</h1>
+  <p>Where each price is likely to be, not which way it will go. 80% and 95% are how often the range should hold.</p>
+  <p id="status" role="status">Loading…</p>
+  <nav aria-label="Asset"></nav>
+  <div class="card" id="chart" role="img"></div>
+  <details class="card"><summary>Forecast table</summary><div class="scroll"><table></table></div></details>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/echarts.min.js"
+  integrity="sha384-C2iskrW/uPW46KzOjrvJIQo4YkV8lkD+QS0CrDN18IIPIpT/g2USu8bTP3nvmIAD" crossorigin="anonymous"></script>
+<script type="module">
+  import { ASSETS, forecastOption, money } from './charts/options.js';
+
+  const dark = matchMedia('(prefers-color-scheme: dark)');
+  const status = document.getElementById('status');
+  const box = document.getElementById('chart');
+  const chart = echarts.init(box);
+  const cache = {};
+  let current;
+
+  function drawTable(data) {
+    const table = document.querySelector('table');
+    table.replaceChildren();
+    const addRow = (cells, tag) => {
+      const tr = table.insertRow();
+      for (const c of cells) tr.appendChild(document.createElement(tag)).textContent = c;
+    };
+    addRow(['Date', 'Middle', '80% low', '80% high', '95% low', '95% high'], 'th');
+    for (const r of data.forecast) {
+      addRow([r.date, ...['center', 'lo80', 'hi80', 'lo95', 'hi95'].map((k) => money(r[k]))], 'td');
+    }
+  }
+
+  // On narrow screens the subtitle wraps and the legend takes several rows, so leave room for both.
+  function fit(option) {
+    if (box.clientWidth >= 760) return option;
+    option.title.subtextStyle.width = box.clientWidth - 40;
+    option.title.subtextStyle.overflow = 'break';
+    option.legend.top = 96;
+    option.legend.itemGap = 12;
+    option.grid.top = box.clientWidth < 480 ? 180 : 150;
+    option.grid.left = 12;
+    option.grid.right = 16;
+    return option;
+  }
+
+  function draw() {
+    const data = cache[current.id];
+    if (!data) return;
+    chart.setOption(fit(forecastOption(data, current.name, dark.matches ? 'dark' : 'light', { interactive: true })), true);
+    box.setAttribute('aria-label', `${current.name} closing price and one-month forecast range; values are in the forecast table`);
+    status.textContent = `Updated ${data.generated}`;
+    drawTable(data);
+  }
+
+  async function show(asset) {
+    current = asset;
+    for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-pressed', b.dataset.id === asset.id);
+    try {
+      if (!cache[asset.id]) {
+        const res = await fetch(`predictions/${asset.id}.json`);
+        if (!res.ok) throw new Error(res.status);
+        cache[asset.id] = await res.json();
+      }
+      if (current === asset) draw();
+    } catch {
+      if (current === asset) status.textContent = `Could not load the ${asset.name} forecast.`;
+    }
+  }
+
+  for (const asset of ASSETS) {
+    const b = document.querySelector('nav').appendChild(document.createElement('button'));
+    b.textContent = asset.name;
+    b.dataset.id = asset.id;
+    b.onclick = () => show(asset);
+  }
+  dark.addEventListener('change', draw);
+  new ResizeObserver(() => { chart.resize(); draw(); }).observe(box);
+  show(ASSETS[0]);
+</script>
+</body>
+</html>

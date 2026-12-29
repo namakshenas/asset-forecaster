@@ -1,0 +1,11 @@
+{
+  "name": "asset-forecaster-charts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "echarts": "6.1.0"
+  }
+}

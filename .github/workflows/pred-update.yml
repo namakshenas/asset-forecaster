@@ -10,30 +10,36 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    
+
     steps:
-      - uses: actions/checkout@v4
-      
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
         with:
-          python-version: '3.11'
+          node-version: '24'
 
-      # Cache the TimesFM checkpoint so it downloads once, not on every daily run.
-      - uses: actions/cache@v4
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
-          path: ~/.cache/huggingface
-          key: hf-timesfm-2.5-200m-pytorch
+          enable-cache: true
 
-      - run: pip install uv
+      # Install exactly what uv.lock and package-lock.json say, so a new upstream
+      # release can't break the daily run. Upgrade on purpose with `uv lock --upgrade`.
+      - run: uv sync --frozen --python 3.11
 
-      - run: uv pip install --system neuralforecast yfinance scipy pydantic plotly kaleido "timesfm[torch]"
+      - run: npm --prefix charts ci --ignore-scripts
 
-      - run: |
-          python update_pred.py
-      
-      - run: |
+      - run: uv run --frozen --python 3.11 python update_pred.py
+
+      - run: npm --prefix charts run render
+
+      - name: Commit updated predictions
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add predictions backtests
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
           git commit -m "[UPD] Update predictions"
           git push

@@ -1,15 +1,12 @@
 [project]
-name = "neural-asset-forecaster"
-version = "0.1.1"
-description = "Daily automated Bitcoin, ETH, GOLD, SILVER, and BRENT price forecasts using neural networks, a Polymarket-implied forecast, and Google's TimesFM foundation model. Updates daily at midnight UTC automatically."
+name = "asset-forecaster"
+version = "0.2.0"
+description = "Daily one-month price range forecasts for Bitcoin, Ethereum, gold, silver and Brent crude."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "kaleido>=1.2.0",
-    "neuralforecast>=3.1.2",
-    "plotly>=6.4.0",
-    "pydantic>=2.12.4",
-    "scipy>=1.16.3",
-    "timesfm[torch]>=2.0.1",
+    "numpy>=2.0",
+    "pandas>=2.3",
+    "statsforecast>=2.0.1",
     "yfinance>=0.2.66",
 ]

@@ -216,3 +216,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 lightning_logs/
+# Chart tooling
+node_modules/
+.DS_Store
